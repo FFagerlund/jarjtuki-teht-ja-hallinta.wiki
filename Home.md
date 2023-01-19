@@ -13,6 +13,7 @@ tarkistetaan toimiiko Cvs lista
 
 ```Import-Csv -Path C:\Users\mika.vainio.adm\Documents\NewUsers.csv -Delimiter ";" -Encoding Default Userlist| Out-GridView```
 
+![image](https://user-images.githubusercontent.com/111054156/213425359-f79eee4a-5db1-4f34-95fc-6f82c5282b22.png)
 
 
 
