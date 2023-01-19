@@ -9,7 +9,7 @@ luo sähköpostit
 kokonimi
 ![image](https://user-images.githubusercontent.com/111054156/213397295-1b3c3893-a033-4b59-849b-7b0c98363923.png)
 
-tarkistetaan toimiiko Cvs lista
+tarkistetaan toimiiko Cvs lista 
 
 ```Import-Csv -Path C:\Users\mika.vainio.adm\Documents\NewUsers.csv -Delimiter ";" -Encoding Default Userlist| Out-GridView```
 
