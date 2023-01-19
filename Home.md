@@ -6,3 +6,6 @@ Luo käyttäjänimet
 luo sähköpostit
 ![image](https://user-images.githubusercontent.com/111054156/213392645-0f60650b-80c9-4cd3-a07d-093a6a0cd90b.png)
 
+kokonimi
+![image](https://user-images.githubusercontent.com/111054156/213397295-1b3c3893-a033-4b59-849b-7b0c98363923.png)
+
