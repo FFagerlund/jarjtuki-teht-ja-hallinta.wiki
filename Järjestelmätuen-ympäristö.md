@@ -70,3 +70,7 @@ JTAD2 | 192.168.192.11
 linuxtesti | 192.168.192.60
 postgresql | 192.168.192.50
 
+# PostgreSQL-tietokantapalvelin
+**ADMINWS**-koneeseen on asennettu postgreSQL 15 **EDB**-jakeluna. Palvelimeen tehtiin seuraavat asetukset :
+
+
