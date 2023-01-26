@@ -44,8 +44,8 @@ Install-ADDSForest `
 -CreateDnsDelegation:$false `
 -DatabasePath "C:\Windows\NTDS" `
 -DomainMode "WinThreshold" `
--DomainName "systemmaintenance.intra" `
--DomainNetbiosName "SYSTEMMAINTENAN" `
+-DomainName "sysmaintenance.intra" `
+-DomainNetbiosName "SYSMAINTENAN" `
 -ForestMode "WinThreshold" `
 -InstallDns:$true `
 -LogPath "C:\Windows\NTDS" `
