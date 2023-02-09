@@ -1,7 +1,7 @@
 Palvelimet on toteutettu virtualisoituna VMWare-alustalle. Sen rakenne on seuraava:
 
 
-![image](https://user-images.githubusercontent.com/111054156/214779346-fc14d2c3-46d5-4caf-9a62-496dee1ea566.png)
+![image](https://user-images.githubusercontent.com/111054156/217778648-38a19ac1-ed51-44f9-8eb3-c68c8385197b.png)
 
 ## JTAD1
 
