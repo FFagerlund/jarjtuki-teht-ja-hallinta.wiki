@@ -60,7 +60,7 @@ local   replication     all
 
 ## Tietokannan pääkäyttäjä
 
-Tietokannan pääkäyttäjälle luotiin tili pgadministrator psql-komenolla. Komennon suoritus edellytää impersonointia postgres-käyttäjäksi: sudo -i -u postgres. Tämän jälkeen käynnistetään komentopohjainen sql-tulkki komennolla psql Uusi käyttäjätunnus on luotava versio 14:n tukemalla tavalla: CREATE ROLE pgadministrator PASSWORD 'Q2werty' SUPERUSER INHERIT LOGIN; Käyttäjänluonnin onnoistumisen voi tarkistaa komellolla \du.
+Tietokannan pääkäyttäjälle luotiin tili ```pgadministrator``` psql-komenolla. Komennon suoritus edellytää impersonointia ```postgres```-käyttäjäksi: ```sudo -i -u postgres```. Tämän jälkeen käynnistetään komentopohjainen sql-tulkki komennolla ```psql``` Uusi käyttäjätunnus on luotava versio 14:n tukemalla tavalla: ```CREATE ROLE pgadministrator PASSWORD 'Q2werty' SUPERUSER INHERIT LOGIN;``` Käyttäjänluonnin onnoistumisen voi tarkistaa komellolla ```\du```.
 
 ## Palomuuriasetukset
 
