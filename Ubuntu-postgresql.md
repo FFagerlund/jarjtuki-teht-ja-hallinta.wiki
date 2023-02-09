@@ -58,3 +58,11 @@ host    all             all             192.168.192.0/24        scram-sha-256
 local   replication     all                      
 ```
 
+## Tietokannan pääkäyttäjä
+
+Tietokannan pääkäyttäjälle luotiin tili pgadministrator psql-komenolla. Komennon suoritus edellytää impersonointia postgres-käyttäjäksi: sudo -i -u postgres. Tämän jälkeen käynnistetään komentopohjainen sql-tulkki komennolla psql Uusi käyttäjätunnus on luotava versio 14:n tukemalla tavalla: CREATE ROLE pgadministrator PASSWORD 'Q2werty' SUPERUSER INHERIT LOGIN; Käyttäjänluonnin onnoistumisen voi tarkistaa komellolla \du.
+
+## Palomuuriasetukset
+
+Graafinen palomuurin hallintaohjelma ei välttämättä tee liikenteen sallivaa sääntöä oikein. Säännön voi tehdä terminaalista komennolla:```sudo ufw allow from 192.168.192.0/24 to any port 5432/tcp```.Terminaalista tehtyjä sääntöjä ei voi muokata graafisesta käyttöliittymästä.
+
