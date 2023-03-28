@@ -1,5 +1,4 @@
-Docker on virtualisointialusta sovellusvirtualisointiin. Sitä käytetään yleensä Linux-alustalla tai Windowsin Linux-alijärjestelmän kautta. Sitä voi ajaa myös HyperV:n tai VirtualBox:n avulla. Järjestelmässä se on asennettu Linux Mint -koneeseen www2.sysmaintenance.intra. Asennusohje: https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/
-
+Docker on virtualisointialusta sovellusvirtualisointiin. Sitä käytetään yleensä Linux-alustalla tai Windowsin Linux-alijärjestelmän kautta. Sitä voi ajaa myös HyperV:n tai VirtualBox:n avulla. Järjestelmässä se on asennettu Linux Mint -koneeseen www2.sysmaintenance.intra.
 # docker asennus linux mint 21
 
 Asennus ohjeet: [computingforgeeks](https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/?utm_content=cmp-true)
