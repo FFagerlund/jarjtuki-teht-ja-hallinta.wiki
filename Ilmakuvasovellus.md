@@ -1,8 +1,15 @@
 * Ubuntu docker
+Palvelin, jonka avulla voidaan prosessoida ilmakuvia
+
 * Ubuntu SQL
+Palvelin, johon tallennetaan ilmakuvat
+
 
 * WS
+WebODM
+
 * WS
+Qgis
 
 
 
