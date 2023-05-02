@@ -1,8 +1,8 @@
-Ubuntu docker
-Ubuntu SQL
+* Ubuntu docker
+* Ubuntu SQL
 
-WS
-WS
+* WS
+* WS
 
 
 
