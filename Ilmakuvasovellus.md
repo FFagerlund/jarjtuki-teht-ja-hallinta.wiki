@@ -1,3 +1,6 @@
+Asennettiin 2 x Ubuntu toiseen laitettiin PostgreSQL ja toiseen Docker
+
+
 * Ubuntu docker
 
 Palvelin, jonka avulla voidaan prosessoida ilmakuvia
