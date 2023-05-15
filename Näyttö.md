@@ -1,12 +1,14 @@
 # Koneet
 
 Asensin Windows Server 22:n, Ubuntun ja Windows 10:n.
-Serveriin asensin Active Directory Domain Service:n. Tein uuden mesän ja nimeksi tuli Kiinteisto.intra ja tein siitä Domain controllerin.
+Serveriin asensin Active Directory Domain Service:n. Tein uuden metsän. Domain nimeksi tuli **Kiinteisto.intra** ja tein siitä Domain controllerin.
 
-Ubuntuun latasin dockerin johon tuli myös portainer. Sitten latasin WebODM:n. Liitin ubuntun Domainiin
+Ubuntuun latasin Dockerin johon tuli myös portainer. Sitten latasin WebODM:n. Liitin ubuntun Domainiin
 
-Lisättiin SQL server ja työ asema Domainiin.
+Lisäsin SQL server ja työasema Domainiin.
 Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama käyttäjä.
+
+## Ubuntun Domain lisäys
 
 ## Ubuntun sovellusket
 
@@ -97,7 +99,11 @@ cd WebODM
 
 > avaa selain osoitteeseen: http://localhost:8000
 
-***
+## Palomuuri asetukset
+Tarkistetaan onko palomuuri päällä:
+```
+sudo ufw status
+```
 
 ### Hyödylliset komennot
 
