@@ -10,6 +10,23 @@ Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama 
 
 # Docker asennus 
 
+Päivitetään tiedot:
+```
+sudo apt-get update
+```
+Asennetaan Dockerin tarvitsemat riippuvuudet:
+```
+sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
+```
+Lisätään Dockeriin virallinen avain:
+```
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/dokcer-archive-keyring.gpg
+```
+Lisätään Dockerin apt-repositorio:
+```
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+```
+
 # Portainer
 
 # WebODM 
