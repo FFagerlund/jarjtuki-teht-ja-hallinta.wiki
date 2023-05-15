@@ -13,11 +13,60 @@ Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama 
 # Portainer
 
 # WebODM 
+There are four programs that need to be installed:
 
-palomuuri asetukset 
+Docker
+Git
+Python (2 or 3)
+Pip
 
+Lataus ubuntu koneeseen
 
-lisääminen domainiin
+```
+$ sudo apt update
+$ curl -fsSL https://get.docker.com -o get-docker.sh
+$ sh get-docker.sh
+$ sudo apt install -y git python python-pip
+```
+
+Tarvitaan myös dockercompose skripti tarkistetaan onko se jo ladattuna
+
+```
+$ docker-compose --version
+```
+Pitäisi tulla tämän lainen vastaus
+```docker-compose version 1.22.0, build f46880f```
+
+Jos ei ole asennettu tällä komennolla saa asennettua
+
+```sudo pip install docker-compose```
+
+## Lataa ja käynnistä WebODM
+```
+git clone https://github.com/OpenDroneMap/WebODM
+cd WebODM
+./webodm.sh start --port 80
+```
+avaa selain osoitteeseen: http://localhost:8000
+
+Hyödylliset komennot
+```
+# Restart WebODM (useful if things get stuck)
+$ ./webodm.sh restart
+
+# Reset the admin user's password if you forget it
+$ ./webodm.sh resetadminpassword newpass
+
+# Update everything to the latest version
+$ ./webodm.sh update
+
+# Store processing results in the specified folder instead of the default location (inside docker)
+$ ./webodm.sh restart --media-dir /path/to/webodm_results
+
+# See all options
+$ ./webodm.sh --help
+```
+
 
 
 
