@@ -8,10 +8,25 @@ Ubuntuun latasin Dockerin johon tuli myös portainer. Sitten latasin WebODM:n. L
 Lisäsin SQL server ja työasema Domainiin.
 Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama käyttäjä.
 Palomuurit win10 alas
-slq stdio management
+slq studio management
+
+
+## IP
+Server22 **192.168.231.50**
+
+Ubuntu **192.168.231.60**
+
+Ubuntu 2 **192.168.231.70**
+
+SQL server **192.168.231.80**
 
 ## Ubuntun Domain lisäys
+Vaihda DNS serverin ip osoitteeksi
 
+Asennetaan tarvittavat paketit:
+```
+apt -y install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+```
 
 ## Ubuntun sovellusket
 
