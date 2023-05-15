@@ -1,4 +1,4 @@
-# Asennus 
+# Koneet
 
 Asensin Windows Server 22:n, Ubuntun ja Windows 10:n.
 Serveriin asensin Active Directoryn ja tein siitä Domain controllerin.
@@ -8,7 +8,12 @@ Ubuntuun latasin dockerin johon tuli myös portainer. Sitten latasin WebODM:n. L
 Lisättiin SQL server ja työ asema Domainiin.
 Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama käyttäjä.
 
-# Docker asennus 
+# Ubuntun sovellusket
+
+Docker jossa Portainer 
+WebODM
+
+## Docker asennus 
 
 Päivitetään tiedot:
 ```
@@ -26,10 +31,26 @@ Lisätään Dockerin apt-repositorio:
 ```
 echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
+Päivitetään tiedot uudestaan:
+```
+sudo apt-get update
+```
+Asennetaan Docker-ohjelma:
+```
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
 
-# Portainer
+## Portainer
 
-# WebODM 
+Luodaan Docker kontti portainer sovellukselle 
+```
+sudo docker volume create portainer_data
+```
+sudo docker run -d -p 9000:9000 --name portainer --restart always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce
+```
+> Portainer on käytettävissä osoitteessa http://localhost:9000
+
+## WebODM 
 There are four programs that need to be installed:
 
 Docker
