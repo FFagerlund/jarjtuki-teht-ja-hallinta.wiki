@@ -105,6 +105,13 @@ Tarkistetaan onko palomuuri päällä:
 sudo ufw status
 ```
 
+```
+sudo ufw allow from 192.168.231.60 to 8000/tcp
+```
+```
+sudo ufw allow from 192.168.231.60 to 9000/tcp
+```
+
 ### Hyödylliset komennot
 
 ```
