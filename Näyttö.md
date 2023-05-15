@@ -27,6 +27,22 @@ Asennetaan tarvittavat paketit:
 ```
 apt -y install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
 ```
+Katsotaan löytääkö AD:n
+```
+realm discover SRV.WORLD
+```
+Tästä tiedostosta piti mettä lisäämään **rdns = false** default_realm kohdan alapuolelle 
+```
+nano /etc/krb5.conf
+```
+
+
+
+
+Liitytään AD:seen
+```
+realm join SRV.WORLD
+```
 
 ## Ubuntun sovellusket
 
