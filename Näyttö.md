@@ -7,6 +7,8 @@ Ubuntuun latasin Dockerin johon tuli myös portainer. Sitten latasin WebODM:n. L
 
 Lisäsin SQL server ja työasema Domainiin.
 Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama käyttäjä.
+Palomuurit win10 alas
+slq stdio management
 
 ## Ubuntun Domain lisäys
 
