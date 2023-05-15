@@ -80,6 +80,7 @@ Jos ei ole asennettu tällä komennolla saa asennettua
 ```sudo pip install docker-compose```
 
 ## Lataa ja käynnistä WebODM
+
 ```
 git clone https://github.com/OpenDroneMap/WebODM
 cd WebODM
@@ -88,7 +89,9 @@ cd WebODM
 avaa selain osoitteeseen: http://localhost:8000
 
 Hyödylliset komennot
-```
+
+
+
 # Restart WebODM (useful if things get stuck)
 $ ./webodm.sh restart
 
