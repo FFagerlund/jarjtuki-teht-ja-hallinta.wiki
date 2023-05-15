@@ -10,6 +10,7 @@ Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama 
 
 ## Ubuntun Domain lisäys
 
+
 ## Ubuntun sovellusket
 
 Docker jossa Portainer 
