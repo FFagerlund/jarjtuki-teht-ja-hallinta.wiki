@@ -5,11 +5,12 @@ Serveriin asensin Active Directory Domain Service:n. Tein uuden metsän. Domain 
 
 Ubuntuun latasin Dockerin johon tuli myös portainer. Sitten latasin WebODM:n. Liitin ubuntun Domainiin
 
-Lisäsin SQL server ja työasema Domainiin.
+Lisäsin SQL serverin ja työaseman Domainiin.
 Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama käyttäjä.
 Palomuurit win10 alas
 slq studio management
-
+Postgresql palomuuri
+```sudo ufw allow 5432```
 
 ## IP
 Server22 **192.168.231.50**
