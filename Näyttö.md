@@ -1,5 +1,7 @@
 WebODM -> Qgis -> MSSQL
+
 skripti AD käyttäjien lisäämiseen 
+
 skripri AD -> SQL
 
 
