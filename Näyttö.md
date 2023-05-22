@@ -1,3 +1,8 @@
+WebODM -> Qgis -> MSSQL
+skripti AD käyttäjien lisäämiseen 
+skripri AD -> SQL
+
+
 # Koneet
 
 Asensin Windows Server 22:n, Ubuntun ja Windows 10:n.
