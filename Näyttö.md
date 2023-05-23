@@ -47,7 +47,7 @@ foreach ($user in $users) {
     $samAccountName = $user."SamAccount name"
     $userPrincipalName = $user."User Principal name"
 
-    $password = "Q2werty" # Voit muuttaa salasanan tarpeen mukaan
+    $password = "Q2werty" 
 
     $securePassword = ConvertTo-SecureString -String $password -AsPlainText -Force
 
