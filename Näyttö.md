@@ -1,6 +1,5 @@
 WebODM -> Qgis -> MSSQL
 
-skripti AD käyttäjien lisäämiseen 
 
 skripri AD -> SQL
 
@@ -33,6 +32,30 @@ Ubuntu **192.168.231.60**
 Ubuntu 2 **192.168.231.70**
 
 SQL server **192.168.231.80**
+
+
+## skripti AD käyttäjien lisäämiseen 
+
+```
+$csvPath = "C:\Users\peruna\Desktop\Book1.csv"
+$users = Import-Csv $csvPath
+
+foreach ($user in $users) {
+    $givenName = $user.Givenname
+    $surname = $user.Surname
+    $name = $user.Name
+    $samAccountName = $user."SamAccount name"
+    $userPrincipalName = $user."User Principal name"
+
+    $password = "Q2werty" # Voit muuttaa salasanan tarpeen mukaan
+
+    $securePassword = ConvertTo-SecureString -String $password -AsPlainText -Force
+
+    New-ADUser -GivenName $givenName -Surname $surname -Name $name -SamAccountName $samAccountName `
+        -UserPrincipalName $userPrincipalName -AccountPassword $securePassword -Enabled $true `
+        -ChangePasswordAtLogon $true -PassThru
+}
+```
 
 ## Ubuntun Domain lisäys
 Vaihda DNS serverin ip osoitteeksi
@@ -165,6 +188,10 @@ $ ./webodm.sh restart --media-dir /path/to/webodm_results
 # See all options
 $ ./webodm.sh --help
 ```
+
+
+
+
 ### Hyödylliset komennot
 
 ```
