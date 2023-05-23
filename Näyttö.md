@@ -3,12 +3,21 @@ WebODM -> Qgis -> MSSQL
 
 skripri AD -> SQL
 
+
+## Network Protocol 
+
 Right-click on "TCP/IP" and select "Properties."
+
 In the "Protocol" tab, ensure that "Enabled" is set to "Yes."
+
 In the "IP Addresses" tab, scroll down to the section for the IP address on which you want to allow connections.
+
 In the "IPAll" section, specify the desired port number in the "TCP Port" field (e.g., 1433 for the default port).
+
 Click "OK" to save the changes.
 
+## Palomuuri asetukset
+1433
 
 # Koneet
 
