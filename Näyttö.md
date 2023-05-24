@@ -70,6 +70,8 @@ Ubuntu 2 **192.168.231.70**
 
 SQL server **192.168.231.80**
 
+Win10 Workstation **192.168.231.90**
+
 
 ## skripti AD käyttäjien lisäämiseen 
 
