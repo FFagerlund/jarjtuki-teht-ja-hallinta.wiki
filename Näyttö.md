@@ -192,6 +192,41 @@ sudo -u admin psql
 psql -d postgres
 
 \conninfo 
+sudo apt update
+sudo apt -y upgrade
+sudo reboot
+```
+### Lisää PostgreSQL repositorioksi
+```
+sudo apt -y install gnupg2
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
+
+
+echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list
+```
+## Asennetaan PostGIS Ubuntuun
+
+```
+sudo apt update
+sudo apt install postgis postgresql-12-postgis-3
+
+sudo -i -u postgres
+
+-bash-4.2$ createuser postgis_test
+-bash-4.2$ createdb postgis_db -O postgis_test
+
+-bash-4.2$ psql -d postgis_db
+psql (11.5 (Debian 11.5-3.pgdg100+1))
+Type "help" for help.
+
+postgis_db=# CREATE EXTENSION postgis;
+CREATE EXTENSION
+
+postgis_db=# SELECT PostGIS_version();
+            postgis_version            
+---------------------------------------
+ 3.5 USE_GEOS=1 USE_PROJ=1 USE_STATS=1
+(1 row)
 ```
 
 ## Palomuuri asetukset
