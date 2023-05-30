@@ -16,18 +16,17 @@ Postgresql palomuuri
 Inbound rule 1433
 Outbound rule 1433
 
- Network Protocol 
+Verkkoprotokolla
 
-Right-click on "TCP/IP" and select "Properties."
+Napsauta hiiren kakkospainikkeella "TCP/IP" ja valitse "Ominaisuudet".
 
-In the "Protocol" tab, ensure that "Enabled" is set to "Yes."
+Siirry "Protokolla"-välilehteen ja varmista, että "Käytössä" on asetettu arvoon "Kyllä".
 
-In the "IP Addresses" tab, scroll down to the section for the IP address on which you want to allow connections.
+Siirry "IP-osoitteet"-välilehteen ja selaa alaspäin osioon, jossa haluat sallia yhteydet.
 
-In the "IPAll" section, specify the desired port number in the "TCP Port" field (e.g., 1433 for the default port).
+"IPAll"-osiossa määritä haluttu porttinumero "TCP-portti"-kenttään (esim. 1433 oletusportille).
 
-Click "OK" to save the changes.
-
+Klikkaa "OK" tallentaaksesi muutokset.
 ## ICMP
 
 MsSQL server pingaus salliminen
