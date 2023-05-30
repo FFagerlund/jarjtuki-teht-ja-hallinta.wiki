@@ -203,31 +203,6 @@ Jätä kaikki profiilit valittuna (Domain, Private, Public). Napsauta "Seuraava"
 
 Anna säännölle nimi, esimerkiksi "Salli ICMP-ping-pyyntö". Voit lisätä myös kuvailevan tekstin halutessasi. Napsauta "Valmis".
 
-
-## skripti AD käyttäjien lisäämiseen 
-
-```
-$csvPath = "C:\Users\peruna\Desktop\Book1.csv"
-$users = Import-Csv $csvPath
-
-foreach ($user in $users) {
-    $givenName = $user.Givenname
-    $surname = $user.Surname
-    $name = $user.Name
-    $samAccountName = $user."SamAccount name"
-    $userPrincipalName = $user."User Principal name"
-
-    $password = "Q2werty" 
-
-    $securePassword = ConvertTo-SecureString -String $password -AsPlainText -Force
-
-    New-ADUser -GivenName $givenName -Surname $surname -Name $name -SamAccountName $samAccountName `
-        -UserPrincipalName $userPrincipalName -AccountPassword $securePassword -Enabled $true `
-        -ChangePasswordAtLogon $true -PassThru
-}
-```
-
-
 # AD Skriptit
 Csv:stä Active directoryyn 
 
