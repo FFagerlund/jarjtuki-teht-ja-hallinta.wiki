@@ -1,53 +1,3 @@
-WebODM -> Qgis -> MSSQL
-
-
-skripri AD -> SQL
-
-
-## Network Protocol 
-
-Right-click on "TCP/IP" and select "Properties."
-
-In the "Protocol" tab, ensure that "Enabled" is set to "Yes."
-
-In the "IP Addresses" tab, scroll down to the section for the IP address on which you want to allow connections.
-
-In the "IPAll" section, specify the desired port number in the "TCP Port" field (e.g., 1433 for the default port).
-
-Click "OK" to save the changes.
-
-## ICMP
-MsSQL server pingaus salliminen
-
-ICMP-liikenteen salliminen Windowsin palomuurissa:
-
-Avaa Windows Defenderin palomuuri.
-
-Vasemmanpuoleisessa ruudussa valitse "Saapuvat säännöt".
-
-Oikeanpuoleisessa ruudussa napsauta "Uusi sääntö..." luodaksesi uuden saapuvan säännön.
-
-Uuden saapuvan säännön avustajassa valitse "Mukautettu" ja napsauta "Seuraava".
-
-Jätä kaikki vaihtoehdot tarkistamatta "Ohjelma" -näytössä ja napsauta "Seuraava".
-
-"Protokolla ja portit" -näytössä valitse "ICMPv4" protokollaksi. Voit valita myös "ICMPv6", jos se on sovellettavissa. Napsauta "Seuraava".
-
-Valitse "Minkä tahansa IP-osoitteen" tai määritä IP-osoitealue, josta aiot pingata SQL-palvelinta. Napsauta "Seuraava".
-
-"Toiminta" -näytössä valitse "Salli yhteys". Napsauta "Seuraava".
-
-Jätä kaikki profiilit valittuna (Domain, Private, Public). Napsauta "Seuraava".
-
-Anna säännölle nimi, esimerkiksi "Salli ICMP-ping-pyyntö". Voit lisätä myös kuvailevan tekstin halutessasi. Napsauta "Valmis".
-
-## Palomuuri asetukset
-MsSQL
-Inbound rule 1433
-Outbound rule 1433
-1433
-
-
 # Koneet
 
 Asensin Windows Server 22:n, Ubuntun ja Windows 10:n.
@@ -57,10 +7,10 @@ Ubuntuun latasin Dockerin johon tuli myös portainer. Sitten latasin WebODM:n. L
 
 Lisäsin SQL serverin ja työaseman Domainiin.
 Seuraavaksi oli SQL Server asennus mentiin perus asetuksilla lisättiin muutama käyttäjä.
-Palomuurit win10 alas
 slq studio management
 Postgresql palomuuri
 ```sudo ufw allow 5432```
+
 
 ## IP
 Server22 **192.168.231.50**
@@ -72,30 +22,6 @@ Ubuntu 2 **192.168.231.70**
 SQL server **192.168.231.80**
 
 Win10 Workstation **192.168.231.90**
-
-
-## skripti AD käyttäjien lisäämiseen 
-
-```
-$csvPath = "C:\Users\peruna\Desktop\Book1.csv"
-$users = Import-Csv $csvPath
-
-foreach ($user in $users) {
-    $givenName = $user.Givenname
-    $surname = $user.Surname
-    $name = $user.Name
-    $samAccountName = $user."SamAccount name"
-    $userPrincipalName = $user."User Principal name"
-
-    $password = "Q2werty" 
-
-    $securePassword = ConvertTo-SecureString -String $password -AsPlainText -Force
-
-    New-ADUser -GivenName $givenName -Surname $surname -Name $name -SamAccountName $samAccountName `
-        -UserPrincipalName $userPrincipalName -AccountPassword $securePassword -Enabled $true `
-        -ChangePasswordAtLogon $true -PassThru
-}
-```
 
 ## Ubuntun Domain lisäys
 Vaihda DNS serverin ip osoitteeksi
@@ -243,6 +169,75 @@ sudo ufw allow from 192.168.231.60 to 8000/tcp
 ```
 sudo ufw allow from 192.168.231.60 to 9000/tcp
 ```
+
+
+## Network Protocol 
+
+Right-click on "TCP/IP" and select "Properties."
+
+In the "Protocol" tab, ensure that "Enabled" is set to "Yes."
+
+In the "IP Addresses" tab, scroll down to the section for the IP address on which you want to allow connections.
+
+In the "IPAll" section, specify the desired port number in the "TCP Port" field (e.g., 1433 for the default port).
+
+Click "OK" to save the changes.
+
+## ICMP
+MsSQL server pingaus salliminen
+
+ICMP-liikenteen salliminen Windowsin palomuurissa:
+
+Avaa Windows Defenderin palomuuri.
+
+Vasemmanpuoleisessa ruudussa valitse "Saapuvat säännöt".
+
+Oikeanpuoleisessa ruudussa napsauta "Uusi sääntö..." luodaksesi uuden saapuvan säännön.
+
+Uuden saapuvan säännön avustajassa valitse "Mukautettu" ja napsauta "Seuraava".
+
+Jätä kaikki vaihtoehdot tarkistamatta "Ohjelma" -näytössä ja napsauta "Seuraava".
+
+"Protokolla ja portit" -näytössä valitse "ICMPv4" protokollaksi. Voit valita myös "ICMPv6", jos se on sovellettavissa. Napsauta "Seuraava".
+
+Valitse "Minkä tahansa IP-osoitteen" tai määritä IP-osoitealue, josta aiot pingata SQL-palvelinta. Napsauta "Seuraava".
+
+"Toiminta" -näytössä valitse "Salli yhteys". Napsauta "Seuraava".
+
+Jätä kaikki profiilit valittuna (Domain, Private, Public). Napsauta "Seuraava".
+
+Anna säännölle nimi, esimerkiksi "Salli ICMP-ping-pyyntö". Voit lisätä myös kuvailevan tekstin halutessasi. Napsauta "Valmis".
+
+## Palomuuri asetukset
+MsSQL
+Inbound rule 1433
+Outbound rule 1433
+1433
+
+
+## skripti AD käyttäjien lisäämiseen 
+
+```
+$csvPath = "C:\Users\peruna\Desktop\Book1.csv"
+$users = Import-Csv $csvPath
+
+foreach ($user in $users) {
+    $givenName = $user.Givenname
+    $surname = $user.Surname
+    $name = $user.Name
+    $samAccountName = $user."SamAccount name"
+    $userPrincipalName = $user."User Principal name"
+
+    $password = "Q2werty" 
+
+    $securePassword = ConvertTo-SecureString -String $password -AsPlainText -Force
+
+    New-ADUser -GivenName $givenName -Surname $surname -Name $name -SamAccountName $samAccountName `
+        -UserPrincipalName $userPrincipalName -AccountPassword $securePassword -Enabled $true `
+        -ChangePasswordAtLogon $true -PassThru
+}
+```
+
 
 # AD Skriptit
 Csv:stä Active directoryyn 
