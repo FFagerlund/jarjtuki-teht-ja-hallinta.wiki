@@ -15,7 +15,7 @@ Postgresql palomuuri
 ## IP
 Server22 **192.168.231.50**
 
-Ubuntu **192.168.231.60**
+Ubuntu 1 **192.168.231.60**
 
 Ubuntu 2 **192.168.231.70**
 
@@ -23,6 +23,7 @@ SQL server **192.168.231.80**
 
 Win10 Workstation **192.168.231.90**
 
+# Ubuntu 1
 ## Ubuntun Domain lisäys
 Vaihda DNS serverin ip osoitteeksi
 
@@ -146,7 +147,52 @@ $ ./webodm.sh restart --media-dir /path/to/webodm_results
 # See all options
 $ ./webodm.sh --help
 ```
+# Ubuntu 2
+Postgre asennnus
 
+```
+sudo apt update
+
+sudo apt install postgresql postgresql-contrib
+
+sudo systemctl start postgresql.service
+
+sudo -i -u postgres
+
+psql
+
+\q
+
+exit
+
+sudo -u postgres psql
+
+\q
+
+createuser --interactive
+
+sudo -u postgres createuser --interactive
+
+Output
+Enter name of role to add: admin
+Shall the new role be a superuser? (y/n) y
+
+createdb admin
+
+postgres createdb admin
+
+sudo adduser admin
+
+sudo -i -u admin
+
+psql
+
+sudo -u admin psql
+
+psql -d postgres
+
+\conninfo 
+```
 
 ## Palomuuri asetukset
 Tarkistetaan onko palomuuri päällä:
@@ -205,6 +251,14 @@ Anna säännölle nimi, esimerkiksi "Salli ICMP-ping-pyyntö". Voit lisätä my�
 
 # AD Skriptit
 Csv:stä Active directoryyn 
+
+sudo apt update
+sudo apt -y upgrade
+sudo reboot
+```
+
+## Lisää PostgreSQL repositorioksi
+
 
 ```
 Import-Module ActiveDirectory
