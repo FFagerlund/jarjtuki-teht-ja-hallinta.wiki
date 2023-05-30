@@ -34,23 +34,14 @@ Katsotaan löytääkö AD:n
 ```
 realm discover SRV.WORLD
 ```
-Tästä tiedostosta piti mettä lisäämään **rdns = false** default_realm kohdan alapuolelle 
+Tästä tiedostosta piti mennä lisäämään **rdns = false** default_realm kohdan alapuolelle 
 ```
 nano /etc/krb5.conf
 ```
-
-
-
-
 Liitytään AD:seen
 ```
 realm join SRV.WORLD
 ```
-
-## Ubuntun sovellusket
-
-Docker jossa Portainer 
-WebODM
 
 ## Docker asennus 
 
