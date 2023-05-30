@@ -12,19 +12,6 @@ Postgresql palomuuri
 ```sudo ufw allow 5432```
 
 
-## Palomuuri asetukset
-Tarkistetaan onko palomuuri päällä:
-```
-sudo ufw status
-```
-
-```
-sudo ufw allow from 192.168.231.60 to 8000/tcp
-```
-```
-sudo ufw allow from 192.168.231.60 to 9000/tcp
-```
-
 # SQL Porttien salliminen
 Inbound rule 1433
 Outbound rule 1433
