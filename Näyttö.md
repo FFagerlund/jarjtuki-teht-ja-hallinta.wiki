@@ -47,6 +47,7 @@ Inbound rule 1433
 Outbound rule 1433
 1433
 
+
 # Koneet
 
 Asensin Windows Server 22:n, Ubuntun ja Windows 10:n.
