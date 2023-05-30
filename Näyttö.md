@@ -161,8 +161,11 @@ sudo ufw allow from 192.168.231.60 to 8000/tcp
 sudo ufw allow from 192.168.231.60 to 9000/tcp
 ```
 
+# SQL Porttien salliminen
+Inbound rule 1433
+Outbound rule 1433
 
-## Network Protocol 
+ Network Protocol 
 
 Right-click on "TCP/IP" and select "Properties."
 
@@ -175,6 +178,7 @@ In the "IPAll" section, specify the desired port number in the "TCP Port" field 
 Click "OK" to save the changes.
 
 ## ICMP
+
 MsSQL server pingaus salliminen
 
 ICMP-liikenteen salliminen Windowsin palomuurissa:
@@ -198,12 +202,6 @@ Valitse "Minkä tahansa IP-osoitteen" tai määritä IP-osoitealue, josta aiot p
 Jätä kaikki profiilit valittuna (Domain, Private, Public). Napsauta "Seuraava".
 
 Anna säännölle nimi, esimerkiksi "Salli ICMP-ping-pyyntö". Voit lisätä myös kuvailevan tekstin halutessasi. Napsauta "Valmis".
-
-## Palomuuri asetukset
-MsSQL
-Inbound rule 1433
-Outbound rule 1433
-1433
 
 
 ## skripti AD käyttäjien lisäämiseen 
