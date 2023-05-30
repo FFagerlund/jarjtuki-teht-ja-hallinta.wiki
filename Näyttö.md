@@ -244,6 +244,41 @@ sudo ufw allow from 192.168.231.60 to 8000/tcp
 sudo ufw allow from 192.168.231.60 to 9000/tcp
 ```
 
+# AD Skriptit
+Csv:stä Active directoryyn 
+
+```
+Import-Module ActiveDirectory
+Import-Module SqlServer
+
+$ADGroupName = "SQLGroup"
+$serverInstance = "192.168.231.80"
+$databaseName = "Kiinteisto"
+ $roleNames = @("db_datareader", "db_datawriter", "db_executor")  
+# Useampi rooli voi olla $roleNames = @("db_datareader", "db_datawriter")
+
+$group = Get-ADGroup -Identity $ADGroupName
+$groupSid = $group.SID.Value
+
+$loginName = "KIINTEISTO\$($group.Name)"
+```
+
+AD:sta SQL:ään
+
+```
+Import-Module ActiveDirectory
+Import-Module SqlServer
+
+$ADGroupName = "SQLGroup"
+$serverInstance = "192.168.231.80"
+$databaseName = "Kiinteisto"
+ $roleNames = @("db_datareader", "db_datawriter", "db_executor")  
+
+$group = Get-ADGroup -Identity $ADGroupName
+$groupSid = $group.SID.Value
+
+$loginName = "KIINTEISTO\$($group.Name)"
+```
 
 
 
